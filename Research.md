@@ -10,6 +10,7 @@ It is a system that allows you to keep every change you make while developing so
 > Commits cannot be changed.
 
 * `init clone` In order to start doing staff in git, you should have use initiliaze your repo
+* `git clone https://github.com/mirayiyidogan/swe_573.git` : it clones the related link repo to your local
 * `git add` . :In oder to deploy your changes from your local repo to git, use this
 * `git add "index.html"` : To stage a specific file
 * `git add css` :  To stage an entire directory: 
