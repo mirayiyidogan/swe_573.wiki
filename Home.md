@@ -1,11 +1,11 @@
 Welcome to the swe_573 wiki!
 
 
-# Progress 📈 
+# [Progress](https://github.com/mirayiyidogan/swe_573/wiki/Progress) 📈 
 
 
 
-# Project 📆 
+# [Project](https://github.com/mirayiyidogan/swe_573/wiki/Project) 📆 
 
 * See the [Project Description](#).
 * Reach the project's [Requirements](#).
@@ -13,6 +13,6 @@ Welcome to the swe_573 wiki!
 * Find about the [User Stories](#)
 * [Final Report](#)
 
-# Research 🔍 
+# [Research](https://github.com/mirayiyidogan/swe_573/wiki/Research) 🔍 
 * [Git as a version management system](#)
 
