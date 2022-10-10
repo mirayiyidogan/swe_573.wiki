@@ -14,5 +14,6 @@ Welcome to the swe_573 wiki!
 * [Final Report](#)
 
 # [Research](https://github.com/mirayiyidogan/swe_573/wiki/Research) 🔍 
-* [Git as a version management system](#)
 
+* [Git as a version management system](https://github.com/mirayiyidogan/swe_573/wiki/Research#git-as-a-version-management-system)
+* [Wikidata](https://github.com/mirayiyidogan/swe_573/wiki/Research#wikidata)
