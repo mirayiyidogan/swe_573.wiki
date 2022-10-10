@@ -12,7 +12,7 @@
 * [Test Cases](https://github.com/mirayiyidogan/swe_573/wiki/Project#test-cases)
 * [Milestone Report](https://github.com/mirayiyidogan/swe_573/wiki/Project#milestone-report)
 
-##  🔍[Research](https://github.com/mirayiyidogan/swe_573/wiki/Research)In this page, you may find the related information about the project.
+##  🔍[Research](https://github.com/mirayiyidogan/swe_573/wiki/Research)
 
 * [Git as a version management system](https://github.com/mirayiyidogan/swe_573/wiki/Project/Requirements)
 * [Wikidata](https://github.com/mirayiyidogan/swe_573/wiki/Project/Project-Plan)
