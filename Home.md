@@ -3,7 +3,7 @@
 That's Miray personal space for SWE 573 class. Welcome, if you have invited 🥷 
 In this Wikipage, I will try to give the much information possible for my work, hope it will be satisfying.
 
-# [Progress](https://github.com/mirayiyidogan/swe_573/wiki/Progress) 📈 
+# [Weekly Reports](https://github.com/mirayiyidogan/swe_573/wiki/Weekly-Reports/)⌛ 
 > On this page, weekly information will be provided about the project flow.
 
 
