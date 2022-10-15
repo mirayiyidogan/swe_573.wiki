@@ -9,10 +9,10 @@ In this Wikipage, I will try to give the much information possible for my work, 
 
 # [Project](https://github.com/mirayiyidogan/swe_573/wiki/Project) 📆 
 
-* See the [Project Description](#).
-* Reach the project's [Requirements](#).
+* See the [Project Description](https://github.com/mirayiyidogan/swe_573/wiki/Project/_edit#project-description).
+* Reach the project's [Requirements](https://github.com/mirayiyidogan/swe_573/wiki/Requirements).
+* Find about the [Scenarios](https://github.com/mirayiyidogan/swe_573/wiki/Scenarios)
 * Follow the [Project Plan](https://github.com/users/mirayiyidogan/projects/1)
-* Find about the [User Stories](#)
 * [Final Report](#)
 
 # [Research](https://github.com/mirayiyidogan/swe_573/wiki/Research) 🔍 
