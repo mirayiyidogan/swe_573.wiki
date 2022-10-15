@@ -6,18 +6,35 @@
 1. How app should save the information?
 1. How long will the content be kept on the site? 
 1. Will the content have an expiration date?
-1. Ulaşılamayan içerikler ile ilgili ne yapılacak?
-1. İçerik hakkında ne gibi bilgiler verilecek?
-1. İçerikleri nasıl görüntüleyeceğiz?
-1. Kaydedilen içerikleri filtreleyebilecek miyiz?
-1. İçerikleri nasıl etiketleyeceğiz?
-1. Kullanıcı kendi etiketlerini oluşturabilecek mi?
-1. If the url is private or needs a token to open, what should we do? 
+1. What to do about inaccessible content?
+1. What information will be given about the content?
+1. How will we display the contents?
+1. Will we be able to filter the recorded content?
+1. How will we label the contents?
+1. Will the user be able to create their own tags?
+1. If the url is private or needs a token to open, what should we do?
+1. Will we create another library/collection from the saved content?
+1. Will the recorded contents be erasable?
+1. Will we be able to edit the recorded content?
+1. How do we catch the same content?
+1. Will we delete the same/similar content automatically, in consultation with the user?
+1. May we ask to take personal notes on their content?
+1. Will we have any other purpose other than viewing the recorded content?
+1. Will we support any direct integration with 3rd party software?
 
 
 
 
+# Draft Requirements of the Project (as a User Story)
 
-# Draft Requirements of the Project
-
-* 
+* As a user, I want to `add a content to my personal area` so that I can be able to reach my contents which I have saved intentinally.
+* As a user, I want to `register to the system` so that I can manage my contents.
+* As a user, I want to `tag my contents` so that I can easily find the contents.
+* As a user, I want to `delete the saved contents` so that I can get rid of unwanted contents.
+* As a user, I want to `filter my content` so that I can find a specific content.
+* As a user, I want to `search a content` so that I can find the content that I wanted.
+* As a user, I want to `create a collection` so that I can categorize the contents as I wanted.
+* As a user, I want to `share my content collection publicy` so that I can share my personal interests with others.
+* As a user, I want to `bring my contents to one place` so that I can easily find what I wanted.
+* As a user, I want to `see only unique contents` so that I do not lost amoung the contents.
+* As a user, I want to `see recent contents added at the top of the page` so that I can go back to the past.
