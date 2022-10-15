@@ -12,6 +12,8 @@
 * [Test Cases](https://github.com/mirayiyidogan/swe_573/wiki/Project#test-cases)
 * [Milestone Report](https://github.com/mirayiyidogan/swe_573/wiki/Project#milestone-report)
 
+##  ⌛ [Weekly Reports](https://github.com/mirayiyidogan/swe_573/wiki/Weekly-Reports/)
+
 ##  🔍[Research](https://github.com/mirayiyidogan/swe_573/wiki/Research)
 
 * [Git as a version management system](https://github.com/mirayiyidogan/swe_573/wiki/Research#git-as-a-version-management-system)
