@@ -2,8 +2,6 @@
 
 ##  👩‍🚀[Introduction](https://github.com/mirayiyidogan/swe_573/wiki/Introduction)
 
-##  📈[Progress](https://github.com/mirayiyidogan/swe_573/wiki/Progress)
-
 ##  📆[Project](https://github.com/mirayiyidogan/swe_573/wiki/Project)
 * [Requirements](https://github.com/mirayiyidogan/swe_573/wiki/Requirements)
 * [Scenarios](https://github.com/mirayiyidogan/swe_573/wiki/Scenarios)
