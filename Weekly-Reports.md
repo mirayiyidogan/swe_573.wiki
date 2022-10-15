@@ -15,6 +15,22 @@ Make a research on Wikidata | Research| 1
 Perform and understand Wikidata Query Service | Trial | 0.5
 Create wiki pages | Documentation | 4
 
+## Week 2
+
+* Needed issues have been created.
+* User Stories as Draft Requirements, Scenario, Elicitation Questions have been prepared.
+* Related wiki documentation has been completed.
+* Project Progress has ben updated.
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Create requirement elicitation questions | Thinking | 1
+Create scenarious | Thinking | 1
+Create User Stories(Draft Requirements) | Research | 2
+Create documentation at wiki about outputs(Scenarios, Elicitation Questions, Requirements, User Stories etc.)| Documentation| 2.5
+Needed arrengement at documentation | Github | 0.5
+
 
 
 
