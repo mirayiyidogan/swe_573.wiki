@@ -5,9 +5,9 @@
 ##  📈[Progress](https://github.com/mirayiyidogan/swe_573/wiki/Progress)
 
 ##  📆[Project](https://github.com/mirayiyidogan/swe_573/wiki/Project)
-* [Requirements](https://github.com/mirayiyidogan/swe_573/wiki/Project#requirements)
+* [Requirements](https://github.com/mirayiyidogan/swe_573/wiki/Requirements)
+* [Scenarios](https://github.com/mirayiyidogan/swe_573/wiki/Scenarios)
 * [Project Plan](https://github.com/mirayiyidogan/swe_573/wiki/Project#project-plan)
-* [User Stories](https://github.com/mirayiyidogan/swe_573/wiki/Project#user-stories)
 * [Diagrams](https://github.com/mirayiyidogan/swe_573/wiki/Project#diagrams)
 * [Test Cases](https://github.com/mirayiyidogan/swe_573/wiki/Project#test-cases)
 * [Milestone Report](https://github.com/mirayiyidogan/swe_573/wiki/Project#milestone-report)
