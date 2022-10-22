@@ -38,3 +38,29 @@
 * As a user, I want to `bring my contents to one place` so that I can easily find what I wanted.
 * As a user, I want to `see only unique contents` so that I do not lost amoung the contents.
 * As a user, I want to `see recent contents added at the top of the page` so that I can go back to the past.
+
+
+# Requirements 
+## Authantication Service:
+>  User should be able login with its username or mail and password
+
+Req List:
+	• Authentication Service
+		○ Login
+			§ Username or Mail
+			§ Password (hashed)
+		○ Sign up
+			§ Name, 
+			§ Surname, 
+			§ Username,
+			§ Mail
+			§ Password (twice)
+			§ Mail authentication
+		○ Reset Password
+			§ Mail
+	• Profile Page
+		○ Username can be change
+		○ Profile photo
+		○ Mail can be change
+	• Save contents/items ()
+	• My Space Field
