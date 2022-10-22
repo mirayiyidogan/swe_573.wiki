@@ -13,6 +13,7 @@ In this Wikipage, I will try to give the much information possible for my work, 
 * Reach the project's [Requirements](https://github.com/mirayiyidogan/swe_573/wiki/Requirements).
 * Find about the [Scenarios](https://github.com/mirayiyidogan/swe_573/wiki/Scenarios)
 * Follow the [Project Plan](https://github.com/users/mirayiyidogan/projects/1)
+* Checkout the [Mockups](https://github.com/mirayiyidogan/swe_573/wiki/Mockups)
 * [Final Report](#)
 
 # [Research](https://github.com/mirayiyidogan/swe_573/wiki/Research) 🔍 
