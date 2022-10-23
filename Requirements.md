@@ -42,25 +42,51 @@
 
 # Requirements 
 ## Authantication Service:
->  User should be able login with its username or mail and password
+> User should be able login with its username or mail and password.
 
-Req List:
-	• Authentication Service
-		○ Login
-			§ Username or Mail
-			§ Password (hashed)
-		○ Sign up
-			§ Name, 
-			§ Surname, 
-			§ Username,
-			§ Mail
-			§ Password (twice)
-			§ Mail authentication
-		○ Reset Password
-			§ Mail
-	• Profile Page
-		○ Username can be change
-		○ Profile photo
-		○ Mail can be change
-	• Save contents/items ()
-	• My Space Field
+> User should be able to register to system with its name, surname, username and password.
+
+> User should be able to verify created account with its email.
+
+> User should be able to reset its password.
+
+## Profile Page:
+> User should be able to change its username.
+
+> User should be able to change its profile picture.
+
+> User should be able to add profile picture.
+
+> User should be able to change its registered mail address.
+
+## Create-a-content Page:
+
+> User should be able to save the contents.
+
+> User should be able to add tags when saving a content.
+
+> User should be able to add note while saving a content.
+
+> User should be able to name a content.
+
+## My-space Page:
+> User should be able to see the saved contents.
+
+> User should be able to delete saved contents.
+
+> User should be able the sort the contents.
+
+> User should be able to filter the contents with tags, date, keyword, content's platform.
+
+
+# Open Questions:
+1. How should the users interact with the posts? 
+1. Is there an admin role? What admin can do and can't?
+1. How will the users interact with each other? 
+1. If the link is gone, are we going to handle it? How?
+1. How we are going to use Wikidata in this project?
+
+
+
+
+
