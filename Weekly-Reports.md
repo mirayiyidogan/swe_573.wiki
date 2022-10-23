@@ -44,8 +44,8 @@ Task | Type of work | Duration(hr)
 -- | -- | --
 Create a system requirements | Thinking | 1.5
 Revise Scenario's section | Thinking | 1
-Create Mockups| Documentation| 2.5
-Needed arrengement at documentation | Github | 1
+Create Mockups| Design | 2.5
+Needed arrengement at documentation | Documentation| 1
 
 
 
