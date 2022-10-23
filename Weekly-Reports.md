@@ -31,6 +31,21 @@ Create User Stories(Draft Requirements) | Research | 2
 Create documentation at wiki about outputs(Scenarios, Elicitation Questions, Requirements, User Stories etc.)| Documentation| 2.5
 Needed arrengement at documentation | Github | 0.5
 
+## Week 3
+
+* Personas and their backstories have been added to the Scenario section.
+* Started to create system requirements.
+* Depending on the requirements, mockups have been prepared.
+* Related issues has been created.
+* Project Progress has ben updated.
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Create a system requirements | Thinking | 1.5
+Revise Scenario's section | Thinking | 1
+Create Mockups| Documentation| 2.5
+Needed arrengement at documentation | Github | 1
 
 
 
