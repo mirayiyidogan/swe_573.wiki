@@ -14,6 +14,7 @@ In this Wikipage, I will try to give the much information possible for my work, 
 * Find about the [Scenarios](https://github.com/mirayiyidogan/swe_573/wiki/Scenarios)
 * Follow the [Project Plan](https://github.com/users/mirayiyidogan/projects/1)
 * Checkout the [Mockups](https://github.com/mirayiyidogan/swe_573/wiki/Mockups)
+* Checkout project related [Issues](https://github.com/mirayiyidogan/swe_573/issues)
 * [Final Report](#)
 
 # [Research](https://github.com/mirayiyidogan/swe_573/wiki/Research) 🔍 
