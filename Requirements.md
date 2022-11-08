@@ -25,7 +25,7 @@
 
 
 
-# Draft Requirements of the Project (as a User Story)
+# User Stories
 
 * As a user, I want to `add a content to my personal area` so that I can be able to reach my contents which I have saved intentinally.
 * As a user, I want to `register to the system` so that I can manage my contents.
@@ -41,25 +41,20 @@
 
 
 # Requirements 
-## Authantication Service:
+
 > User should be able login with its username or mail and password.
 
 > User should be able to register to system with its name, surname, username and password.
 
-> User should be able to verify created account with its email.
-
 > User should be able to reset its password.
 
-## Profile Page:
-> User should be able to change its username.
+> User should be able to change its user informations.
 
 > User should be able to change its profile picture.
 
 > User should be able to add profile picture.
 
 > User should be able to change its registered mail address.
-
-## Create-a-content Page:
 
 > User should be able to save the contents.
 
@@ -69,7 +64,6 @@
 
 > User should be able to name a content.
 
-## My-space Page:
 > User should be able to see the saved contents.
 
 > User should be able to delete saved contents.
@@ -78,6 +72,41 @@
 
 > User should be able to filter the contents with tags, date, keyword, content's platform.
 
+>User should be able to see public content without loged in.
+
+>User should be able to save contents with their URLs.
+
+>User should be able to comment the contents.
+
+>User should be able to edit saved contents.
+
+>User should be able to search contents.
+
+>User should be able to delete contents.
+
+>User should be able to delete comments.
+
+>User should be to edit their comments.
+
+>User should be able to publicly share its contents.
+
+>User should be able to save its contents privately.
+
+>User should be able to tag its content.
+
+>User sould be able to remove the tag from its content.
+
+>The system should have a web application.
+
+>The system should keep passwords, encrypted in the database.
+
+>The system should be written with Python and Django Framework.
+
+>The system should be used PostgreSQL.
+
+>The system should be dockerize.
+
+>
 
 # Open Questions:
 1. How should the users interact with the posts? 
