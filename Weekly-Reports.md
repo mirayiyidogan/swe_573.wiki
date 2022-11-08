@@ -58,7 +58,7 @@ Needed arrengement at documentation | Documentation| 1
 
 Task | Type of work | Duration(hr)
 -- | -- | --
-Watching Django tutorials Django | Learning | 12
+Watching Django tutorials Django | Learning | 16
 Writing related code | Coding| 12
 Issue creation and progress update| Project Management | 1
 Needed arrengement at documentation | Documentation| 2
