@@ -48,7 +48,36 @@ Create Mockups| Design | 2.5
 Needed arrengement at documentation | Documentation| 1
 
 
+## Week 4
 
+* Started to learn Django Framework.
+* Preparing the environment and connecting it with Git.
+* Initial Models has been created.
+* Project Progress has ben updated.
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 12
+Writing related code | Coding| 12
+Issue creation and progress update| Project Management | 1
+Needed arrengement at documentation | Documentation| 2
+
+## Week 5
+
+* Continue to learn Django Framework.
+* Authantication processes has been initialized.
+* Initial Pages has been created.
+* Project Progress has ben updated.
+* Wiki Documentation has been updated
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 8
+Writing related code | Coding| 12
+Issue creation and progress update| Project Management | 1
+Needed arrengement at documentation | Documentation| 2
 
 
 
