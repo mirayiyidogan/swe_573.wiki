@@ -79,6 +79,66 @@ Writing related code | Coding| 12
 Issue creation and progress update| Project Management | 1
 Needed arrengement at documentation | Documentation| 2
 
+## Week 6
+
+* Continue to learn Django Framework.
+* Worked on Content Model and Comment model.
+* Project Progress has ben updated.
+* Wiki Documentation has been updated
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 4
+Writing related code | Coding| 6
+Issue creation and progress update| Project Management | 0.5
+Needed arrengement at documentation | Documentation| 0.5
+
+## Week 7
+
+* Continue to learn Django Framework.
+* Project Progress has ben updated.
+* Wiki Documentation has been updated
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 2
+Writing related code | Coding| 1
+Issue creation and progress update| Project Management | 0.5
+Needed arrengement at documentation | Documentation| 0.5
+
+## Week 8
+
+* Continue to learn Django Framework.
+* Started to search Unit test and Docker processes.
+* Project Progress has ben updated.
+* Wiki Documentation has been updated
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 2
+Writing related code | Coding| 2
+Docker and Unit test Research | Research | 1
+Issue creation and progress update| Project Management | 0.5
+Needed arrengement at documentation | Documentation| 0.5
+
+## Week 9
+
+* Continue to learn Django Framework.
+* Docker has been setup and implemented.
+* Project Progress has ben updated.
+* Wiki Documentation has been updated
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 2
+Writing related code | Coding| 2
+Dockerization | Setup| 8
+Issue creation and progress update| Project Management | 0.5
+Needed arrengement at documentation | Documentation| 0.5
 
 
 
