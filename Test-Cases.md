@@ -1,0 +1,1 @@
+In order to check the functionality of the basic processes of the related web application, unit test is written.
