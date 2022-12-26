@@ -10,7 +10,6 @@
 * [Diagrams](https://github.com/mirayiyidogan/swe_573/wiki/Project#diagrams)
 * [Test Cases](https://github.com/mirayiyidogan/swe_573/wiki/Project#test-cases)
 * [Issues](https://github.com/mirayiyidogan/swe_573/issues)
-* [Milestone Report](https://github.com/mirayiyidogan/swe_573/wiki/Project#milestone-report)
 
 ##  ⌛ [Weekly Reports](https://github.com/mirayiyidogan/swe_573/wiki/Weekly-Reports/)
 
