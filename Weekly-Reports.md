@@ -140,6 +140,60 @@ Dockerization | Setup| 8
 Issue creation and progress update| Project Management | 0.5
 Needed arrengement at documentation | Documentation| 0.5
 
+## Week 10
+
+* Continue to learn Django Framework.
+* Docker file has been updated.
+* Env file and gitignore file has been updated.
+* Project Progress has ben updated.
+* Wiki Documentation has been updated
+* Unit test is created.
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 2
+Writing related code | Coding| 2
+Dockerization | Setup| 8
+Unit Test | Test | 3
+Issue creation and progress update| Project Management | 0.5
+Needed arrengement at documentation | Documentation| 0.5
+
+## Week 11
+
+* Continue to learn Django Framework.
+* Worked on separating development and production environments.
+* Project Progress has ben updated.
+* Wiki Documentation has been updated
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 8
+Writing related code | Coding| 12
+Implementing MySQL DB | Coding| 2
+Issue creation and progress update| Project Management | 0.5
+Needed arrengement at documentation | Documentation| 0.5
+
+## Week 12
+
+* Continue to learn Django Framework.
+* Docker has been setup and implemented.
+* MySQL DB is implemented.
+* Project deployed to AWS.
+* Project Progress has ben updated.
+* Wiki Documentation has been updated
+
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+Watching Django tutorials Django | Learning | 2
+Implementing MySQL DB | Coding| 36
+Dockerization | Build | 4
+AWS Deployment | Deploy | 4
+Issue creation and progress update| Project Management | 1.5
+Needed arrengement at documentation | Documentation| 1
+
 
 
 
