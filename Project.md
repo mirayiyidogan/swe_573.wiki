@@ -9,4 +9,3 @@ This is a project about a creating Web Application which you may use to save the
 ##  [Requirements](https://github.com/mirayiyidogan/swe_573/wiki/Requirements)
 ##  [Scenarios](https://github.com/mirayiyidogan/swe_573/wiki/Scenarios)
 ##  [Diagrams](https://github.com/mirayiyidogan/swe_573/wiki/Test-Cases)
-##  Milestone Report
