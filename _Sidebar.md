@@ -7,7 +7,6 @@
 * [Scenarios](https://github.com/mirayiyidogan/swe_573/wiki/Scenarios)
 * [Mockups](https://github.com/mirayiyidogan/swe_573/wiki/Mockups)
 * [Project Plan](https://github.com/mirayiyidogan/swe_573/wiki/Project#project-plan)
-* [Diagrams](https://github.com/mirayiyidogan/swe_573/wiki/Project#diagrams)
 * [Test Cases](https://github.com/mirayiyidogan/swe_573/wiki/Project#test-cases)
 * [Issues](https://github.com/mirayiyidogan/swe_573/issues)
 
