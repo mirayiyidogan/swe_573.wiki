@@ -188,7 +188,7 @@ Needed arrengement at documentation | Documentation| 0.5
 Task | Type of work | Duration(hr)
 -- | -- | --
 Watching Django tutorials Django | Learning | 2
-Implementing MySQL DB | Coding| 36
+Implementing DB | Coding| 40
 Dockerization | Build | 4
 AWS Deployment | Deploy | 4
 Issue creation and progress update| Project Management | 1.5
