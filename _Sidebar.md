@@ -2,7 +2,7 @@
 
 ##  👩‍🚀[Introduction](https://github.com/mirayiyidogan/swe_573/wiki/Introduction)
 
-##  📆[Project](https://github.com/mirayiyidogan/swe_573/wiki/Project)
+## 📆[Project](https://github.com/mirayiyidogan/swe_573/wiki/Project)
 * [Requirements](https://github.com/mirayiyidogan/swe_573/wiki/Requirements)
 * [Scenarios](https://github.com/mirayiyidogan/swe_573/wiki/Scenarios)
 * [Mockups](https://github.com/mirayiyidogan/swe_573/wiki/Mockups)
@@ -10,9 +10,11 @@
 * [Test Cases](https://github.com/mirayiyidogan/swe_573/wiki/Test-Cases)
 * [Issues](https://github.com/mirayiyidogan/swe_573/issues)
 
-##  ⌛ [Weekly Reports](https://github.com/mirayiyidogan/swe_573/wiki/Weekly-Reports/)
+## ⌛[Weekly Reports](https://github.com/mirayiyidogan/swe_573/wiki/Weekly-Reports/)
 
-##  🔍[Research](https://github.com/mirayiyidogan/swe_573/wiki/Research)
+## 💼 [Deliverables](https://github.com/mirayiyidogan/swe_573/wiki/Deliverables)
+
+## 🔍[Research](https://github.com/mirayiyidogan/swe_573/wiki/Research)
 
 * [Git as a version management system](https://github.com/mirayiyidogan/swe_573/wiki/Research#git-as-a-version-management-system)
 * [Wikidata](https://github.com/mirayiyidogan/swe_573/wiki/Research#wikidata)
