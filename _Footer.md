@@ -1,0 +1,1 @@
+## 💼 [Deliverables](https://github.com/mirayiyidogan/swe_573/wiki/Deliverables)
