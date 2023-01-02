@@ -9,6 +9,7 @@
 * [Project Plan](https://github.com/mirayiyidogan/swe_573/wiki/Project#project-plan)
 * [Test Cases](https://github.com/mirayiyidogan/swe_573/wiki/Test-Cases)
 * [Issues](https://github.com/mirayiyidogan/swe_573/issues)
+* [UML Diagrams&Images](https://github.com/mirayiyidogan/swe_573/wiki/UML-Diagram-and-Images)
 
 ## ⌛[Weekly Reports](https://github.com/mirayiyidogan/swe_573/wiki/Weekly-Reports/)
 
